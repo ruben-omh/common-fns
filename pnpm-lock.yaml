@@ -34,8 +34,8 @@ catalogs:
       specifier: 0.2.1
       version: 0.2.1
     '@lazyconfig/presets':
-      specifier: 0.2.0
-      version: 0.2.0
+      specifier: 0.2.1
+      version: 0.2.1
     '@microsoft/api-extractor':
       specifier: 7.60.2
       version: 7.60.2
@@ -132,7 +132,7 @@ importers:
         version: 0.2.1(@microsoft/api-extractor@7.60.2(@types/node@26.6.5))
       '@lazyconfig/presets':
         specifier: 'catalog:'
-        version: 0.2.0(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))
+        version: 0.2.1(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))
       eslint:
         specifier: 'catalog:'
         version: 10.16.0(jiti@2.7.0)
@@ -186,7 +186,7 @@ importers:
         version: 0.2.1(@microsoft/api-extractor@7.60.2(@types/node@26.6.5))
       '@lazyconfig/presets':
         specifier: 'catalog:'
-        version: 0.2.0(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))
+        version: 0.2.1(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))
       '@microsoft/api-extractor':
         specifier: 'catalog:'
         version: 7.60.2(@types/node@26.6.5)
@@ -1096,10 +1096,6 @@ packages:
     resolution: {integrity: sha512-Y5gmQ+KxzqCrBFJfLvFEPvvwD3LDiNZoTT2yeFBm96M8qhmqSzQc5DvX3rheAaAMjyIvMXOCLS/mWfdpONsjyQ==}
     engines: {node: '>=22.12.0'}
 
-  '@commitlint/types@21.2.3':
-    resolution: {integrity: sha512-sGEA473TlCvhCGNoTBY9OXZVWdscIXdGt0dm8EpB+2MRfmt8LNh/X56P/T3nCtEB+eH5qGEa3odphSAoUxSfSQ==}
-    engines: {node: '>=22.12.0'}
-
   '@commitlint/types@21.3.0':
     resolution: {integrity: sha512-3tg5Ea8vNvA1a1oBoyTcRXNJwVWZec9LBxud8XYmljNeYtya2ZToaGUyFlAfctiHIHDmf1Ijq5F8zXmnEY9r2w==}
     engines: {node: '>=22.12.0'}
@@ -1373,16 +1369,16 @@ packages:
       jest-junit:
         optional: true
 
-  '@lazyconfig/presets@0.2.0':
-    resolution: {integrity: sha512-w3lqklTgmxZLWjGJbjsAS5jLN8oaPtV7BbyBDVQ13Gd//LjU1FltS+lqu+/rR0iwvXIfLEUMLoipBROehDImJA==}
+  '@lazyconfig/presets@0.2.1':
+    resolution: {integrity: sha512-omASMbwa4pF3iP+GuXqi+tQlY0bco8g+bEl/Aw4s0MH5XJ9IlzxW5SdfXc22pYqRFi8h+YDRj63vvZKR3kt89Q==}
     engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
 
   '@lazyconfig/prettier@0.1.0':
     resolution: {integrity: sha512-x8nTcp9X3k9wXod49xZxpR6zLOgK+t9+FGd7/bqBlyMXLG/6XwwanN0rxpu7yY9BMNoOBW6vKzbx69cXsGeGyQ==}
     engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
 
-  '@lazyconfig/rollup@0.1.2':
-    resolution: {integrity: sha512-2KHJPxKWR8qgiIblAfrgktKRJD9HBTi01bTiIbjML3Xva0qYxeU8FAEdYs9priK/KL2WpuV6z6w49wpj94XvCw==}
+  '@lazyconfig/rollup@0.1.3':
+    resolution: {integrity: sha512-14hOe/xPCJgp6K5Yl0bWG7OSlzOqCdPuPyVHUOoygORRzOp4T7U6tLkUXcKkKAhtnrWgm56pO+euwze9iW6EuA==}
     engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
     peerDependencies:
       '@rollup/plugin-babel': ^7.0.0
@@ -4595,7 +4591,7 @@ snapshots:
 
   '@commitlint/config-conventional@21.2.4':
     dependencies:
-      '@commitlint/types': 21.2.3
+      '@commitlint/types': 21.3.0
       conventional-changelog-conventionalcommits: 10.4.1
 
   '@commitlint/config-conventional@21.3.0':
@@ -4684,11 +4680,6 @@ snapshots:
   '@commitlint/top-level@21.2.0':
     dependencies:
       escalade: 3.2.0
-
-  '@commitlint/types@21.2.3':
-    dependencies:
-      conventional-commits-parser: 7.1.4
-      picocolors: 1.1.1
 
   '@commitlint/types@21.3.0':
     dependencies:
@@ -5018,14 +5009,14 @@ snapshots:
       '@swc/jest': 0.2.39(@swc/core@1.16.22)
       jest-junit: 17.0.0
 
-  '@lazyconfig/presets@0.2.0(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))':
+  '@lazyconfig/presets@0.2.1(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))(rollup@4.70.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))':
     dependencies:
       '@lazyconfig/api-extractor': 0.1.0
       '@lazyconfig/commitlint': 0.1.1
       '@lazyconfig/eslint': 0.1.2(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.7.0)))(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint-plugin-n@18.6.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(globals@17.15.0)(typescript-eslint@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))
       '@lazyconfig/jest': 0.2.1(@swc/core@1.16.22)(@swc/jest@0.2.39(@swc/core@1.16.22))(jest-junit@17.0.0)(jest@30.5.2(@types/node@26.6.5))
       '@lazyconfig/prettier': 0.1.0
-      '@lazyconfig/rollup': 0.1.2(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(rollup@4.70.0)
+      '@lazyconfig/rollup': 0.1.3(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(rollup@4.70.0)
       '@lazyconfig/tsconfig': 0.1.0
     transitivePeerDependencies:
       - '@eslint/js'
@@ -5051,7 +5042,7 @@ snapshots:
 
   '@lazyconfig/prettier@0.1.0': {}
 
-  '@lazyconfig/rollup@0.1.2(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(rollup@4.70.0)':
+  '@lazyconfig/rollup@0.1.3(@rollup/plugin-babel@7.2.0(@babel/core@8.1.5)(@types/babel__core@7.20.5)(rollup@4.70.0))(@rollup/plugin-node-resolve@16.0.3(rollup@4.70.0))(@rollup/plugin-terser@1.1.0(rollup@4.70.0))(rollup@4.70.0)':
     dependencies:
       rollup: 4.70.0
     optionalDependencies:
