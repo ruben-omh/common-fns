@@ -1,5 +1,3 @@
-import { isNumber } from "./isNumber";
-
 /**
  * Builds an array of numbers from `start` up to (but not including) `end`.
  *
@@ -25,7 +23,7 @@ import { isNumber } from "./isNumber";
  * ```
  */
 export function range(start: number, end: number, step = 1): number[] {
-	if (!isNumber(start) || !isNumber(end) || !isNumber(step)) {
+	if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
 		throw new RangeError(`range(): start, end, and step must be finite numbers.`);
 	}
 

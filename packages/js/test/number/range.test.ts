@@ -40,4 +40,19 @@ describe("range", () => {
 	it("throws when step is 0", () => {
 		expect(() => range(0, 5, 0)).toThrow(RangeError);
 	});
+
+	it("throws when start is NaN or infinite", () => {
+		expect(() => range(NaN, 5)).toThrow(RangeError);
+		expect(() => range(Infinity, 5)).toThrow(RangeError);
+	});
+
+	it("throws when end is NaN or infinite", () => {
+		expect(() => range(0, NaN)).toThrow(RangeError);
+		expect(() => range(0, Infinity)).toThrow(RangeError);
+	});
+
+	it("throws when step is NaN or infinite", () => {
+		expect(() => range(0, 5, NaN)).toThrow(RangeError);
+		expect(() => range(0, 5, Infinity)).toThrow(RangeError);
+	});
 });
