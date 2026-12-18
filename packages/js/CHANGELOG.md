@@ -1,5 +1,11 @@
 # @common-fns/js
 
+## 0.2.2
+
+### Patch Changes
+
+- [#61](https://github.com/ruben-omh/common-fns/pull/61) [`1231cdd`](https://github.com/ruben-omh/common-fns/commit/1231cdd7cd16995cdd484d7e94af0f895011132c) Thanks [@ruben-omh](https://github.com/ruben-omh)! - `range()` now rejects non-finite `start`, `end` or `step` as documented. Previously a `NaN` argument returned an empty array and an infinite argument threw an unclear "Invalid array length" error; both now throw a `RangeError` explaining that the arguments must be finite numbers.
+
 ## 0.2.1
 
 ### Patch Changes
