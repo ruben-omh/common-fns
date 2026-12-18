@@ -41,7 +41,7 @@ catalog:
   "@babel/preset-env": "8.1.5"
   "@babel/preset-typescript": "8.1.5"
   "@changesets/changelog-github": "2.0.1"
-  "@changesets/cli": "3.1.0"
+  "@changesets/cli": "3.2.0"
   "@commitlint/cli": "21.3.0"
   "@lazyconfig/cli": "0.2.1"
   "@lazyconfig/presets": "0.2.1"
