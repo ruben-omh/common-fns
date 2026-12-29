@@ -13,6 +13,9 @@ overrides:
   cross-spawn: ">=7.1.1"
   minimatch: ">=11.0.10"
   glob: ">=14.0.6"
+  # semver 7.x <7.8.6 has a ReDoS; pin the 7.x line to the fix. Exact, not a
+  # range, to collapse every 7.x edge onto one resolution.
+  "semver@>=7.0.0": "7.8.6"
 
 allowedDeprecatedVersions:
   glob: "*"
